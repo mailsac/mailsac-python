@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mailsac"
+version = "1.0.0"
+description = "Receive and check emails in Python tests: sign-up links, one-time codes, password resets."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["email testing", "test email", "otp", "pytest", "selenium", "playwright", "disposable email"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Topic :: Communications :: Email",
+  "Topic :: Software Development :: Testing",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://mailsac.com"
+Documentation = "https://mailsac.com/docs/api"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mailsac"]
